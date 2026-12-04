@@ -86,6 +86,6 @@ Have a high-quality FinTech paper, open dataset, or technical resource that woul
 
 ## 👨‍🏫 Maintainer
 
-**Ali Asadullah Shah (Sir Asad)**  
-Visiting Faculty — FAST-NUCES, Karachi Campus  
+**Ali Asadullah Shah**  
+Faculty — FAST-NUCES, Karachi Campus  
 GitHub: [@aliasadullahshah](https://github.com/aliasadullahshah)

@@ -2,12 +2,17 @@
 
 ![Institution](https://img.shields.io/badge/Institution-FAST--NUCES%20Karachi-004B87?style=for-the-badge)
 ![Program](https://img.shields.io/badge/Focus-BS%20FinTech%20%26%20Computing-1F7A8C?style=for-the-badge)
-![Community](https://img.shields.io/badge/AWS-Builder%20Center%20Space-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+[![Join AWS Builder Center](https://img.shields.io/badge/Join%20AWS-Builder%20Center%20Space-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://builder.aws.com/connect/space/a1d3e721-0f46-30bd-b815-0f68b7263b8f?inviteId=9a96dda6-c342-47de-9b9b-e42520b6d70f)
 ![Status](https://img.shields.io/badge/Status-Active%20Resource%20Hub-2EA043?style=for-the-badge)
 
 A curated academic and engineering repository for **FAST-NUCES Karachi** students exploring financial technology, applied AI, cloud architecture, software quality assurance, and modern computing.
 
-This repository serves as a single, version-controlled home for **FinTech research papers, foundational reading material, course handouts, practical codebases, and hands-on lab projects**.
+> ### 🚀 Join Our AWS Builder Center Space
+> Connect with fellow FAST-NUCES Karachi students for **"Learn with AWS"** career roadmaps, free student perks (12 months Skill Builder Premium, AWS credits, and a $100 certification voucher), and technical discussions:
+>
+> **👉 [Join FinTech Builders — FAST-NUCES Karachi on AWS Builder Center](https://builder.aws.com/connect/space/a1d3e721-0f46-30bd-b815-0f68b7263b8f?inviteId=9a96dda6-c342-47de-9b9b-e42520b6d70f)**
+>
+> Direct invite link: https://builder.aws.com/connect/space/a1d3e721-0f46-30bd-b815-0f68b7263b8f?inviteId=9a96dda6-c342-47de-9b9b-e42520b6d70f
 
 ---
 
@@ -15,14 +20,14 @@ This repository serves as a single, version-controlled home for **FinTech resear
 
 The repository currently hosts core reference documents covering digital finance fundamentals, agentic AI governance, and AI evaluation in financial systems:
 
-| Document | Focus Area | Format |
+| Document | Focus Area | Access |
 | :--- | :--- | :--- |
-| **Fintech & Digital Finance — Body of Knowledge** | Core FinTech domain taxonomy, digital banking, and financial systems | Document |
-| [**Governing Agentic AI in FinTech.pdf**](./Governing%20Agentic%20AI%20in%20FinTech.pdf) | Risk management, compliance, and governance frameworks for autonomous AI in finance | PDF |
-| **Context-Aware Pre-Deployment Evaluation of ...** | Pre-deployment testing, validation, and evaluation of AI models in context | PDF |
-| **Who Approved This? Coding Agents, Human A...** | Human-in-the-loop oversight, approval workflows, and governance for coding agents | PDF |
+| **Fintech & Digital Finance — Body of Knowledge** | Core FinTech domain taxonomy, digital banking, and financial systems | [Open PDF](./PASTE_EXACT_FILENAME_1.pdf) |
+| **Governing Agentic AI in FinTech** | Risk management, compliance, and governance frameworks for autonomous AI in finance | [Open PDF](./Governing%20Agentic%20AI%20in%20FinTech.pdf) |
+| **Context-Aware Pre-Deployment Evaluation** | Pre-deployment testing, validation, and evaluation of AI models in context | [Open PDF](./PASTE_EXACT_FILENAME_2.pdf) |
+| **Who Approved This? Coding Agents & Human Oversight** | Human-in-the-loop oversight, approval workflows, and governance for coding agents | [Open PDF](./PASTE_EXACT_FILENAME_3.pdf) |
 
-> **Tip for students:** Click any file directly in the repository view above to read in-browser, or clone the repo locally for offline reading and reference during semester projects and FYP ideation.
+> **Tip for students:** Click **Open PDF** to read in-browser, or clone the repo locally for offline reading and reference during semester projects and FYP ideation.
 
 ---
 
@@ -43,9 +48,7 @@ official/
 
 ## 🌐 Connected Learning Ecosystem
 
-Pair the reading materials here with our live hands-on environments:
-
-* **AWS Builder Center Space:** [FinTech Builders - FAST-NUCES Karachi](https://builder.aws.com/connect/space/a1d3e721-0f46-30bd-b815-0f68b7263b8f?inviteId=9a96dda6-c342-47de-9b9b-e42520b6d70f) — Join for *"Learn with AWS"* career roadmaps, free student perks (Skill Builder Premium, cloud credits, certification vouchers), and technical discussions.
+* **AWS Builder Center Space:** [Join FinTech Builders - FAST-NUCES Karachi](https://builder.aws.com/connect/space/a1d3e721-0f46-30bd-b815-0f68b7263b8f?inviteId=9a96dda6-c342-47de-9b9b-e42520b6d70f)
 * **Hands-On Lab:** [Agentic QA AWS Lab](https://github.com/aliasadullahshah/agentic-qa-aws-lab) — Practical Python, Playwright, and AI agent testing lab runnable in Google Colab.
 * **FinTech News & Learning Portal:** [fintechbulletins.com](https://fintechbulletins.com) — Educational FinTech updates, guides, and live market resources.
 
@@ -60,7 +63,7 @@ git clone [https://github.com/FAST-NUCES-FinTech/official.git](https://github.co
 cd official
 ```
 
-Whenever new handouts, code, or papers are announced, pull the latest updates:
+Pull the latest updates whenever new papers, handouts, or code labs are released:
 
 ```bash
 git pull origin main
